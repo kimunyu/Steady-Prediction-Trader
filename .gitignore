@@ -1,0 +1,18 @@
+# Secrets — never commit keys or env files
+.env
+.env.*
+!.env.example
+
+# Bot runtime state and logs (live outside the repo; covered here too)
+state.json
+state.json.lock
+state.json.tmp.*
+*.log.jsonl
+bot.log
+
+# Grader/local output
+/output/
+output/
+
+# Dependencies (none required, but keep the tree clean)
+node_modules/
